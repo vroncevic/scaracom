@@ -5,13 +5,10 @@ on:
     branches: [ master, main ]
     paths:
       - 'scaracom/**/*.py'
-      - 'setup.py'
   pull_request:
     branches: [ master, main ]
     paths:
       - 'scaracom/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 

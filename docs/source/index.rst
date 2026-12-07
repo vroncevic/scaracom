@@ -19,7 +19,7 @@ other information that should be provided before the modules are installed.
    :target: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_python_checker.yml
 
 .. |scaracom python package| image:: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package_checker.yml/badge.svg
-   :target: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package.yml
+   :target: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package_checker.yml
 
 .. |scaracom interface checker| image:: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml/badge.svg
    :target: https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml
@@ -83,14 +83,9 @@ To install **scaracom** type the following
     tar xvzf scaracom-x.y.z.tar.gz
     cd scaracom-x.y.z/
     # python3
-    python3 -m pip install .
-
-Install using py setup
-^^^^^^^^^^^^^^^^^^^^^^^
-
-.. code-block:: bash
-
-    python3 setup.py install --record files.txt
+    python3 -m pip install --upgrade pip setuptools packaging build
+    python3 -m build --no-isolation --wheel
+    pip3 install ./dist/scaracom-*-py3-none-any.whl
 
 📦 Dependencies
 ---------------
@@ -309,7 +304,7 @@ Please read `CONTRIBUTING.md <https://github.com/vroncevic/scaracom/blob/dev/CON
 
 |gplv3 license| |apache license|
 
-Copyright (C) 2026 by `vroncevic.github.io/scaracom <https://vroncevic.github.io/scaracom>`_
+Copyright (C) 2026 - 2027 by `vroncevic.github.io/scaracom <https://vroncevic.github.io/scaracom>`_
 
 **scaracom** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,

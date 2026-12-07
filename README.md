@@ -10,7 +10,7 @@ The README is used to introduce the modules and provide instructions on
 how to install the modules, any machine dependencies it may have and any
 other information that should be provided before the modules are installed.
 
-[![scaracom python checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_python_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_python_checker.yml) [![scaracom python package](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package.yml) [![scaracom interface checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml) [![scaracom isp checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_isp_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_isp_checker.yml) [![scaracom srp checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_srp_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_srp_checker.yml) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/) [![GitHub issues open](https://img.shields.io/github/issues/vroncevic/scaracom.svg)](https://github.com/vroncevic/scaracom/issues) [![GitHub contributors](https://img.shields.io/github/contributors/vroncevic/scaracom.svg)](https://github.com/vroncevic/scaracom/graphs/contributors)
+[![scaracom python checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_python_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_python_checker.yml) [![scaracom python package](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_package_checker.yml) [![scaracom interface checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_interface_checker.yml) [![scaracom isp checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_isp_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_isp_checker.yml) [![scaracom srp checker](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_srp_checker.yml/badge.svg)](https://github.com/vroncevic/scaracom/actions/workflows/scaracom_srp_checker.yml) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/) [![GitHub issues open](https://img.shields.io/github/issues/vroncevic/scaracom.svg)](https://github.com/vroncevic/scaracom/issues) [![GitHub contributors](https://img.shields.io/github/contributors/vroncevic/scaracom.svg)](https://github.com/vroncevic/scaracom/graphs/contributors)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -19,7 +19,6 @@ other information that should be provided before the modules are installed.
 - [🚀 Installation](#-installation)
     - [Install using pip](#install-using-pip)
     - [Install using build](#install-using-build)
-    - [Install using py setup](#install-using-py-setup)
 - [📦 Dependencies](#-dependencies)
 - [📁 Framework structure](#-framework-structure)
   - [🏗 Architecture & SOLID Principles](#-architecture--solid-principles)
@@ -59,12 +58,6 @@ tar xvzf scaracom-x.y.z.tar.gz
 cd scaracom-x.y.z/
 # python3
 python3 -m pip install .
-```
-
-##### Install using py setup
-
-```bash
-python3 setup.py install --record files.txt
 ```
 
 ### 📦 Dependencies
@@ -345,7 +338,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
-Copyright (C) 2026 by [vroncevic.github.io/scaracom](https://vroncevic.github.io/scaracom)
+Copyright (C) 2026 - 2027 by [vroncevic.github.io/scaracom](https://vroncevic.github.io/scaracom)
 
 **scaracom** is free software; you can redistribute it and/or modify
 it under the same terms as Python itself, either Python version 3.x or,

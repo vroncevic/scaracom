@@ -8,13 +8,10 @@ on:
     branches: [ master, main ]
     paths:
       - 'scaracom/**/*.py'
-      - 'setup.py'
   pull_request:
     branches: [ master, main ]
     paths:
       - 'scaracom/**/*.py'
-      - 'setup.py'
-
 jobs:
   isp_gate:
     runs-on: ubuntu-latest
