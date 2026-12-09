@@ -4,7 +4,7 @@
 Module
     smoke_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaracom is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -26,10 +26,10 @@ from unittest import TestCase
 from scaracom import __version__
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaracom'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaracom'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaracom/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -44,4 +44,4 @@ class SmokeTestCase(TestCase):
         '''
             Verifies package version attribute exists and is non-empty.
         '''
-        self.assertEqual(__version__, '1.0.2')
+        self.assertEqual(__version__, '1.0.3')
